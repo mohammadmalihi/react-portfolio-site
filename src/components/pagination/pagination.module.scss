@@ -1,0 +1,32 @@
+.paginationContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.paginationInner {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.paginationButton {
+  padding: 6px 12px;
+  border: none;
+  background: white;
+  cursor: pointer;
+  border-radius: 4px;
+  font-family: "vazir";
+  font-size: 14px;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.activePage {
+  background: #007bff;
+  color: white;
+}

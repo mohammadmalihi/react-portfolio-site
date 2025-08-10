@@ -1,0 +1,17 @@
+.iconTextWrapper {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  direction: rtl;
+}
+
+.iconContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px;
+}
+
+.text {
+  text-align: right;
+}

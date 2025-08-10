@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'vazir';
+    font-style: normal;
+    font-weight: 500;
+    src: url('./samizcore/Vazir-Medium.eot');
+   
+    src: url('./samizcore/Vazir-Medium.woff2') format('woff2'),
+         url('./samizcore/Vazir-Medium.woff') format('woff'),
+         url('./samizcore/Vazir-Medium.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'IranNastaliq';
+    font-style: normal;
+    font-weight: 500;
+    src: url('./samizcore/IranNastaliq/IranNastaliq.ttf');   
+}
+
+

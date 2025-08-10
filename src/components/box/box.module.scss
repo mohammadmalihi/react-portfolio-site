@@ -1,0 +1,43 @@
+.serviceBox {
+  background-color: #fff;
+  border: none;
+
+  &.custom-box {
+    background-color: #fff;
+    border-radius: 20px;
+  }
+}
+
+.boxHeader,
+.boxBody,
+.boxFooter {
+  border: none;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left,
+.center,
+.right {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.center {
+  justify-content: center;
+}
+
+.right {
+  justify-content: flex-end;
+}
+
+.item {
+  margin: 0 4px;
+  display: flex;
+  align-items: center;
+}

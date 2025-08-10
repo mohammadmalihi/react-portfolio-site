@@ -1,0 +1,50 @@
+.comboBoxContainer {
+  position: relative;
+  font-family: vazir;
+  direction: rtl;
+}
+
+.comboBox {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px 12px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.iconComboBox {
+  font-size: 1.2rem;
+}
+
+.dropdownComboBoxMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  max-height: 200px;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+.modalContent {
+  border-radius: 12px;
+}
+
+.closeButton {
+  font-size: 1.5rem;
+  color: #777;
+  cursor: pointer;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: #000;
+  }
+}

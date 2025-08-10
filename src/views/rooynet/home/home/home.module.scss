@@ -1,0 +1,157 @@
+.section1 {
+  position: relative;
+  height: 700px;
+  margin: 0;
+  background: linear-gradient(
+    to top right,
+    rgba(42, 45, 48, 0.95),
+    rgba(59, 46, 79, 0.95)
+  );
+  color: white;
+  font-family: sans-serif;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 50px;
+}
+
+.section1::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(to bottom, transparent, #2a2d30);
+}
+
+.img1 {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  display: block;
+}
+.section2 {
+  background-image: url("../../../../assets/images/background2.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 40px;
+  height: 500px;
+  width: 100%;
+  margin: 0;
+}
+.iconText2 {
+  color: #9655cb;
+  font-size: 20px;
+  font-family: "vazir";
+  .label {
+    color: aliceblue;
+  }
+}
+.leftCol {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.buttonsRow {
+  justify-content: flex-end;
+  margin-top: auto;
+}
+
+.container {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  border: none;
+}
+.scroller {
+  display: inline-flex;
+  gap: 10px;
+}
+
+.scroller img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+.section3 {
+  position: relative;
+  height: auto;
+  margin: 0;
+  background-color: #2a2d30;
+  color: white;
+  font-family: sans-serif;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 50px;
+}
+// .box {
+//   height: auto;
+//
+//   border-radius: 2.5rem;
+// }
+.box {
+  position: relative;
+  overflow: hidden;
+  background-color: rgb(34, 36, 38, 1);
+  border-radius: 2.5rem;
+  height: auto;
+  margin-top: 20px;
+
+  .img8 {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    pointer-events: none;
+  }
+}
+
+.img8 {
+  width: 100%;
+}
+.iconText3 {
+  font-size: 0.75rem;
+}
+
+.section5 {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 30px;
+  direction: rtl;
+  position: sticky;
+  height: 100vh;
+  width: 290px;
+  transition: top 0.3s ease;
+  scrollbar-width: none;
+}
+
+.box2 {
+  background-color: rgb(65, 70, 74, 0.8);
+  margin-top: 20px;
+  border-radius: 2.5rem;
+}
+
+.box3 {
+  background-color: rgb(65, 70, 74, 0);
+  width: 100%;
+}
+.section6 {
+  margin-top: 10px;
+}

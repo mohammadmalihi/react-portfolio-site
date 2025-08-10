@@ -1,0 +1,26 @@
+.input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 40px;
+  font-size: 12px;
+  box-sizing: border-box;
+  padding-left: 30px;
+  font-family: "vazir";
+}
+.roundedInput {
+  border-radius: 100px;
+  margin-bottom: 10px;
+}
+.input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+.showPasswordButton {
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #007bff;
+  cursor: pointer;
+  font-size: 18px;
+}

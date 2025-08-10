@@ -1,0 +1,42 @@
+.supportIcon {
+  position: fixed;
+  bottom: 50px;
+  left: 50px;
+  z-index: 1000;
+  background-color: #023e8a;
+  border-radius: 100px;
+  cursor: pointer;
+
+  .iconsupportIcon {
+    width: 65px;
+    height: 65px;
+  }
+  .tooltipsupportIcon {
+    position: absolute;
+    top: 15px;
+    left: 100px;
+    transform: translateX(-50%);
+    background-color: #023e8a;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+
+  &:hover .tooltipsupportIcon {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  &:hover {
+    opacity: 0.8;
+  }
+  @media (max-width: 768px) {
+    bottom: 10px;
+    left: 10px;
+  }
+}

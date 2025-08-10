@@ -1,0 +1,60 @@
+.infoContainer {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+
+  .infoIcon {
+    width: 30px;
+    height: 30px;
+    background-color: #ebebeb;
+    border-radius: 50%;
+    color: #787878;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: #d6d6d6;
+    }
+  }
+
+  .tooltipInfoButton {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    background-color: #ebebeb;
+    color: #787878;
+    padding: 8px 12px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 90vw;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    font-family: "vazir", sans-serif;
+    font-size: 14px;
+    white-space: normal;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+
+    &:before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      right: -8px;
+      transform: translateY(-50%);
+      border: 6px solid transparent;
+      border-left-color: #ebebeb;
+    }
+  }
+
+  &:hover .tooltipInfoButton {
+    opacity: 1;
+    visibility: visible;
+  }
+}

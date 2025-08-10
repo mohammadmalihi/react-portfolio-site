@@ -1,0 +1,33 @@
+.folderContainer {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.folderIcon {
+  font-size: 48px;
+  color: #40a0f1;
+  transition: transform 0.3s ease;
+}
+
+.folderContainer::after {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 35px;
+  width: 30px;
+  height: 40px;
+  background-color: #f1f1f1;
+  border-radius: 4px;
+  transform: scale(0);
+  transition: transform 0.3s ease-in-out;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.folderContainer:hover::after {
+  transform: scale(1);
+}
+
+.folderContainer:hover .folderIcon {
+  transform: rotate(0deg);
+}

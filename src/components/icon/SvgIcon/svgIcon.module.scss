@@ -1,0 +1,18 @@
+.svg {
+  width: 70px;
+  height: 70px;
+}
+
+.path {
+  transition: all 0.3s ease;
+
+  &.active {
+    filter: drop-shadow(0 0px 10px #ffd47e);
+    fill: #b29a6a;
+  }
+
+  &.inactive {
+    filter: none;
+    fill: #929daf;
+  }
+}

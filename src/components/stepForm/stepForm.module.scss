@@ -1,0 +1,123 @@
+.stepFormWrapper {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  font-family: "vazir", sans-serif;
+  direction: rtl;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 32px;
+  // padding: 20px;
+}
+
+.stepItem {
+  text-align: center;
+}
+.circle {
+  width: 50px;
+  height: 50px;
+  background-color: #e3e6ea;
+  color: #555;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0 auto;
+}
+
+.active {
+  background-color: #061951;
+  border: 2px solid #fff;
+  outline: 4px solid #1890ff;
+  color: #fff;
+}
+
+.stepTitle {
+  font-size: 15px;
+  color: #555;
+  margin-top: 8px;
+  white-space: nowrap;
+}
+
+.activeTitle {
+  color: #061951;
+  font-weight: bold;
+}
+
+.stepDescription {
+  font-size: 11px;
+  color: #999;
+  margin-top: 4px;
+  white-space: nowrap;
+}
+
+.stepDivider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dividerLine {
+  width: 60%;
+  height: 1px;
+  background-color: #d1d1d1;
+}
+
+.formSection {
+  border-top: 1px solid #ddd;
+  padding-top: 1rem;
+}
+
+.formHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+
+  h3 {
+    font-size: 1rem;
+  }
+
+  .cancel {
+    color: red;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+}
+.formGrid {
+  margin-bottom: 1rem;
+}
+
+.formField {
+  label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-size: 0.9rem;
+    text-align: right;
+    direction: rtl;
+  }
+
+  select {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 0.9rem;
+  }
+
+  .required {
+    color: red;
+    margin-right: 0.25rem;
+  }
+}
+.stepDivider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+}

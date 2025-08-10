@@ -1,0 +1,175 @@
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  width: 100%;
+  // max-width: 50px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+//  اندازه‌های دکمه (Button sizes)
+.buttonSmall {
+  font-size: 12px;
+}
+
+.buttonMedium {
+  font-size: 9px;
+  padding: 8px;
+}
+
+.buttonLarge {
+  font-size: 14px;
+  padding: 10px 20px;
+}
+
+.buttonXLarge {
+  font-size: 14px;
+  padding: 100px;
+}
+
+// رنگ‌های پس‌زمینه دکمه (Button background colors)
+.bPrimary1 {
+  background-color: rgba(68, 70, 72, 0.5);
+  color: white;
+}
+.bPrimary2 {
+  color: white;
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+  --tw-gradient-from: #9655cb;
+  --tw-gradient-stops: var(--tw-gradient-from),
+    var(--tw-gradient-to, rgb(150 85 203 / 0));
+  --tw-gradient-to: #6e3eaa;
+  color: white;
+}
+.bPrimary3 {
+  background-color: rgba(255, 255, 255, 0);
+  color: white;
+  &:hover {
+    color: #8d8d8d;
+  }
+}
+.bPrimary4 {
+  background-color: rgba(255, 255, 255, 0.78);
+  color: rgba(0, 150, 199, 0.4);
+}
+.bPrimary5 {
+  background-color: #d9d9d9;
+  color: #6e6e6e;
+}
+.bPrimary6 {
+  background-color: #ffffff00;
+  color: #ffffff;
+}
+.bPrimary7 {
+  background-color: #2985ff;
+  color: #ffffff;
+}
+.bPrimary8 {
+  background-color: #fff;
+  color: #2f55ed;
+}
+.bPrimary9 {
+  background-color: #0096c7;
+  color: #ffffff;
+}
+.bPrimary10 {
+  background-color: #d9d9d9;
+  color: #6e6e6e;
+  &:hover {
+    background-color: #0096c7;
+    color: #ffffff;
+  }
+}
+.bPrimary11 {
+  background-color: rgb(103, 107, 115, 1);
+}
+.bSuccess {
+  background-color: #28a745;
+  color: white;
+}
+.bWarning {
+  background-color: #f80000;
+  color: white;
+}
+
+// تنظیمات بردر دکمه (Button border settings)
+.bWithBorder {
+  border-style: solid;
+}
+
+.bBorderThin {
+  border-width: 1px;
+}
+
+.bBorderThick {
+  border-width: 3px;
+}
+
+// وزن و استایل فونت (Font weight & style)
+.bNormal {
+  font-weight: normal;
+}
+
+.bBold {
+  font-weight: bold;
+}
+
+.bItalic {
+  font-style: italic;
+}
+
+// گوشه‌های گرد دکمه (Rounded button corners)
+.bRoundedSmall {
+  border-radius: 5px;
+}
+
+.bRoundedMedium {
+  border-radius: 10px;
+}
+
+.bRoundedLarge {
+  border-radius: 100px;
+}
+
+//تنظیمات آیکون داخل دکمه (Button icon styles)
+.bIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+}
+
+.bIconBg {
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 5px;
+  border-radius: 50%;
+}
+
+//افکت‌های هاور برای دکمه (Button hover effects)
+.bHoverPrimary:hover {
+  background-color: #6e6e6e;
+}
+
+.bHoverSuccess:hover {
+  background-color: #218838;
+}
+
+.bHoverWarning:hover {
+  background-color: #d68910;
+}
+
+//تغییر رنگ متن هنگام هاور (Change text color on hover)
+.bChangeTextColorOnHover:hover {
+  color: black !important;
+}
+.childIcon {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 8px;
+  font-size: 18px;
+}
